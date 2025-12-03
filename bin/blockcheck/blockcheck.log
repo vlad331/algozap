@@ -1,0 +1,31 @@
+* checking system
+CYGWIN detected
+firewall type is windivert
+* checking already running DPI bypass processes
+* checking prerequisites
+* checking DNS
+system DNS is working
+comparing system resolver to public DNS : 8.8.8.8
+pornhub.com : OK
+ntc.party : MISMATCH
+-- system resolver :
+130.255.77.28
+-- 8.8.8.8 :
+37.209.192.10
+37.209.194.10
+37.209.196.10
+156.154.169.24
+156.154.170.24
+156.154.171.24
+-- POSSIBLE DNS HIJACK DETECTED. ZAPRET WILL NOT HELP YOU IN CASE DNS IS SPOOFED !!!
+-- DNS CHANGE OR DNSCRYPT MAY BE REQUIRED
+* searching working DoH server
+https://cloudflare-dns.com/dns-query : FAIL
+https://dns.google/dns-query : FAIL
+https://dns.quad9.net/dns-query : FAIL
+https://dns.adguard.com/dns-query : FAIL
+https://common.dot.dns.yandex.net/dns-query : FAIL
+all DoH servers failed
+could not find working DoH server. exiting.
+
+press enter to continue
